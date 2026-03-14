@@ -1,0 +1,4 @@
+venv/
+TradingBot.egg-info/
+logs/
+.env
